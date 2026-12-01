@@ -123,7 +123,7 @@ PanelWindow {
 
             radius: width / 2
 
-            color: root.muted ? "#FFFF5555" : "#BBFFFFFF"
+            color: root.muted ? "#FFFF5555" : "#FF23D8CF"
 
             Behavior on height {
                 NumberAnimation {
