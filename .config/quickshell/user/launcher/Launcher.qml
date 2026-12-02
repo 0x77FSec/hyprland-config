@@ -88,17 +88,9 @@ FloatingWindow {
                 }
             }
 
-            // Section heading
+            
 
-            Text {
-                text: "APPLICATIONS"
-
-                color: "#00FF99"
-
-                font.pixelSize: 11
-                font.bold: true
-                font.letterSpacing: 1.5
-            }
+       
 
             // Application list
 
