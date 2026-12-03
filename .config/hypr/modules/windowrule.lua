@@ -59,6 +59,12 @@ hl.window_rule({ match = { class = "^(md.obsidian.Obsidian)$", title = "^Setting
 hl.window_rule({ match = { class = "^(md.obsidian.Obsidian)$", title = "^(Settings|Community plugins|Community themes|Release Notes).*", }, float = true, center = true, size = { "1000", "650" }, })
 
 
+
+
+-- ################################
+-- ######## Launcher ################
+-- ################################
+
 hl.window_rule({
     name = "quickshell-launcher",
     match = {
@@ -69,3 +75,19 @@ hl.window_rule({
     size = { 864, 486 },
     center = true,
 })
+
+
+-- ################################
+-- ######## Satty ################
+-- ################################
+
+hl.window_rule({
+    match = {
+        class = "^(com.gabm.satty)$",
+        initial_title = "satty",
+    },
+    float = true,
+    size = { 964, 486 },
+    center = true,
+})
+

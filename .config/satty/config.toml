@@ -1,0 +1,2 @@
+[general]
+output-filename = "~/Pictures/Screenshots/screenshot-%Y-%m-%d.png"
