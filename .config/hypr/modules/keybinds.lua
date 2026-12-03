@@ -27,7 +27,7 @@ hl.bind("SUPER + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 &&
 hl.bind("PRINT",hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots/"))
 
 -- Region
-hl.bind("SHIFT + PRINT",hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots/"))
+hl.bind("SHIFT + PRINT", hl.dsp.exec_cmd("hyprshot -m region --raw | satty --filename -"))
 
 -- ######################
 -- ### WINDOW FOCUS #####
