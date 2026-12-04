@@ -1,0 +1,42 @@
+.widget-mpris {
+  margin: 4px 0;
+  padding: 12px;
+  color: var(--text-primary);
+  background: var(--bg-widget);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-tile);
+}
+
+.widget-mpris-album-art {
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
+}
+
+.widget-mpris-title {
+  margin: 0 0 2px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.widget-mpris-subtitle {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.widget-mpris-player > box > box:last-child {
+  margin-top: 12px;
+}
+
+.widget-mpris-content button {
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  transition: color var(--t-fast), background var(--t-fast);
+}
+
+.widget-mpris-content button:hover,
+.widget-mpris button:hover {
+  color: var(--text-hover);
+  background: var(--hover-dim);
+}

@@ -1,0 +1,39 @@
+* {
+  /* Deep charcoal glass surfaces */
+  --bg-panel: rgba(15, 17, 25, 0.94);
+  --bg-widget: rgba(28, 31, 43, 0.96);
+  --bg-tile: rgba(37, 41, 56, 0.92);
+  --bg-tile-hover: rgba(49, 54, 73, 0.98);
+
+  /* Critical notifications */
+  --bg-critical: rgba(65, 20, 31, 0.96);
+  --bg-critical-hover: rgba(86, 25, 40, 0.98);
+  --border-critical: rgba(255, 90, 115, 0.62);
+  --shadow-critical: rgba(220, 35, 65, 0.28);
+
+  /* Controls and accent */
+  --btn-on: #8b91ff;
+  --btn-off: rgba(225, 229, 245, 0.78);
+  --accent: #a3a8ff;
+  --accent-hover: #858cff;
+  --accent-dim: rgba(139, 145, 255, 0.20);
+  --hover-dim: rgba(139, 145, 255, 0.16);
+
+  /* Borders */
+  --border-subtle: rgba(205, 211, 245, 0.10);
+  --border-glass: rgba(205, 211, 245, 0.17);
+
+  /* Text */
+  --text-primary: rgba(245, 247, 255, 0.96);
+  --text-secondary: rgba(210, 215, 235, 0.76);
+  --text-dim: rgba(170, 177, 205, 0.58);
+  --text-hover: #ffffff;
+
+  /* Shape and motion */
+  --radius-panel: 20px;
+  --radius-widget: 10px;
+  --radius-tile: 12px;
+  --radius-btn: 8px;
+  --t-fast: 150ms ease;
+  --t-mid: 220ms ease;
+}

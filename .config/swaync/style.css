@@ -1,0 +1,62 @@
+@import url("modules/variables.css");
+@import url("modules/mpris.css");
+@import url("modules/notification.css");
+@import url("modules/slider.css");
+@import url("modules/title-dnd.css");
+
+* {
+  outline-width: 0;
+  outline-style: none;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.background,
+.view {
+  background: transparent;
+}
+
+button {
+  outline: none;
+  box-shadow: none;
+}
+
+button:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* --- MAIN CONTAINER --- */
+.control-center {
+  padding: 20px 14px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-panel);
+}
+
+/* --- SCROLLBAR --- */
+.control-center scrollbar {
+  background: transparent;
+  border: none;
+}
+
+.control-center scrollbar slider {
+  background: var(--accent-dim);
+  border-radius: 6px;
+  transition: background var(--t-fast);
+}
+
+.control-center scrollbar slider:hover {
+  background: var(--accent-hover);
+}
+
+/* --- NOTIFICATION GROUP --- */
+.notification-group.collapsed {
+  background: var(--bg-widget);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-widget);
+}
+
+.notification-row {
+  padding: 6px 1px;
+}
