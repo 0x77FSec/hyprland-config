@@ -38,7 +38,32 @@ PanelWindow {
         anchors.verticalCenter: parent.verticalCenter
         anchors.rightMargin: 22
 
-        spacing: 16
+        spacing: 25
+
+           
+        // NOTIFICATION BUTTON
+        Item {
+            Layout.preferredWidth: 30
+            Layout.preferredHeight: 36
+        
+            Text {
+                anchors.centerIn: parent
+        
+                text: "󰂚"
+                font.pixelSize: 20
+                color: "#ffffff"
+            }
+        
+            MouseArea {
+                anchors.fill: parent
+                cursorShape: Qt.PointingHandCursor
+        
+                onClicked: {
+                    Quickshell.execDetached(["swaync-client", "-t"])
+                }
+            }
+        }
+   
         // BATTERY
         Text {
             text: "󰁹 " +
@@ -54,7 +79,7 @@ PanelWindow {
         Text {
             text: Qt.formatDateTime(clock.date, "hh:mm")
 
-            font.pixelSize: 18
+            font.pixelSize: 17
             color: "#ffffff"
 
             Layout.alignment: Qt.AlignVCenter
@@ -69,7 +94,7 @@ PanelWindow {
                 anchors.centerIn: parent
 
                 text: "󰐥"
-                font.pixelSize: 26
+                font.pixelSize: 25
                 color: "#ff5555"
             }
 
